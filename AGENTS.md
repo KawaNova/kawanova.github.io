@@ -16,3 +16,5 @@
 | ファイル | 主な対象テーマ | 参照タイミング |
 | :--- | :--- | :--- |
 | [portal_ops.md](database/memory/portal_ops.md) | `build_portal.py`・`app-ads.txt`・`sitemap.xml` 保守定石 | ポータル改修・公開ファイル更新時 |
+
+- **やり取り中の知見外部化＆週次自動定着**: コミット時は原因・制約を1行含め、毎週日曜 22:15（`Asia/Tokyo`）の **`Weekly Memory Consolidate (All Depts)`** が `git log` から `database/memory/*.md`（各80行以内）を上書き圧縮し、限定コミット＆プッシュまで自動実行する。
