@@ -1,0 +1,690 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="light dark" />
+<link rel="icon" href="data:," />
+<title>アプリ一覧｜まっきー スキマ5分で資格勉強</title>
+<meta name="description" content="まっきーが個人開発しているAndroidアプリの一覧。Google Playで製品版リリース中の資格・語学アプリと、暮らし・その他のアプリを掲載しています。" />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Zen+Kaku+Gothic+New:wght@500;700;900&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --paper:#f4f7f6;
+    --ink:#0e2422;
+    --ink-2:#435c59;
+    --line:#c9d8d5;
+    --teal:#00798a;
+    --teal-deep:#00525f;
+    --teal-bright:#00a3b5;
+    --orange:#e06426;
+    --row-hover:#e9f1ef;
+    --chip:#e2eeec;
+  }
+  @media (prefers-color-scheme: dark){
+    :root{
+      --paper:#0b1b1a;
+      --ink:#e8f2f0;
+      --ink-2:#9db8b4;
+      --line:#26403d;
+      --teal:#2bb3c4;
+      --teal-deep:#7fd3de;
+      --teal-bright:#2bb3c4;
+      --orange:#f07f45;
+      --row-hover:#122826;
+      --chip:#16302d;
+    }
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0;background:var(--paper);color:var(--ink);
+    font-family:"Zen Kaku Gothic New",sans-serif;
+    font-size:15px;line-height:1.75;font-weight:500;
+    padding-bottom:max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px));
+  }
+  .mono{font-family:"IBM Plex Mono",monospace}
+  a{color:inherit}
+  button{font:inherit;cursor:pointer}
+
+  /* ---------- header ---------- */
+  header{
+    display:flex;align-items:center;gap:14px;
+    padding:14px clamp(16px,4vw,44px);
+    border-bottom:2px solid var(--ink);
+  }
+  .mark{flex:none;line-height:0}
+  .brand{font-weight:900;font-size:17px;letter-spacing:.02em;line-height:1.3}
+  .brand small{display:block;font-size:13px;font-weight:700;color:var(--ink-2)}
+  header nav{margin-left:auto;display:flex;gap:4px}
+  header nav a{
+    text-decoration:none;font-weight:700;font-size:13px;
+    padding:10px 12px;min-height:36px;display:inline-flex;align-items:center;
+  }
+  header nav a:hover{color:var(--teal)}
+  @media (max-width:640px){ header nav{display:none} }
+
+  /* ---------- hero ---------- */
+  .hero{position:relative;padding:clamp(36px,7vw,84px) clamp(16px,4vw,44px) 0;overflow:hidden}
+  .hero-meta{
+    display:flex;flex-wrap:wrap;gap:8px 28px;
+    font-size:13px;font-weight:700;color:var(--teal-deep);
+    letter-spacing:.14em;margin-bottom:clamp(18px,3vw,34px);
+  }
+  .hero-meta span::before{content:"— "}
+  h1{
+    margin:0;font-weight:900;line-height:1.14;letter-spacing:.01em;
+    font-size:clamp(42px,9.2vw,118px);
+  }
+  h1 .teal{color:var(--teal)}
+  h1 .num{font-family:"IBM Plex Mono",monospace;font-weight:500;letter-spacing:-.04em}
+  .hero-lead{
+    max-width:36em;margin:clamp(20px,3.5vw,36px) 0 0;font-size:17px;
+  }
+  .hero-lead strong{color:var(--teal-deep)}
+  .vertical{
+    position:absolute;right:clamp(10px,3vw,40px);top:clamp(90px,14vw,170px);
+    writing-mode:vertical-rl;font-weight:700;font-size:13px;
+    letter-spacing:.5em;color:var(--ink-2);
+  }
+  @media (max-width:640px){ .vertical{display:none} }
+
+  /* timetable strip */
+  .timetable{
+    margin-top:clamp(30px,5vw,56px);
+    border-top:2px solid var(--ink);border-bottom:1px solid var(--line);
+    display:grid;grid-template-columns:repeat(4,1fr);
+  }
+  .timetable > div{padding:14px 16px 16px;border-left:1px solid var(--line)}
+  .timetable > div:first-child{border-left:none;padding-left:0}
+  .timetable .t{font-family:"IBM Plex Mono",monospace;font-size:17px;color:var(--teal-deep)}
+  .timetable .d{font-size:13px;font-weight:700;color:var(--ink-2);line-height:1.6}
+  @media (max-width:640px){
+    .timetable{grid-template-columns:1fr 1fr}
+    .timetable > div{border-top:1px solid var(--line)}
+    .timetable > div:nth-child(-n+2){border-top:none}
+    .timetable > div:nth-child(3){border-left:none;padding-left:0}
+  }
+
+  /* ---------- sections ---------- */
+  section{padding:clamp(44px,7vw,84px) clamp(16px,4vw,44px) 0}
+  .sec-head{display:flex;align-items:baseline;gap:18px;border-bottom:2px solid var(--ink);padding-bottom:12px}
+  .sec-head .no{font-family:"IBM Plex Mono",monospace;font-size:15px;color:var(--orange)}
+  h2{margin:0;font-size:clamp(26px,4.5vw,40px);font-weight:900;line-height:1.3}
+  .sec-head p{margin:0 0 0 auto;font-size:13px;font-weight:700;color:var(--ink-2);text-align:right}
+  @media (max-width:640px){ .sec-head p{display:none} }
+
+  /* filter */
+  .filters{display:flex;flex-wrap:wrap;gap:8px;margin:22px 0 6px}
+  .filters button{
+    min-height:40px;padding:8px 18px;border-radius:999px;
+    border:1.5px solid var(--ink);background:transparent;color:var(--ink);
+    font-weight:700;font-size:13px;letter-spacing:.06em;
+  }
+  .filters button[aria-pressed="true"]{background:var(--teal);border-color:var(--teal);color:#fff}
+  @media (prefers-color-scheme: dark){
+    .filters button[aria-pressed="true"]{color:#06201e}
+  }
+  .count{font-size:13px;font-weight:700;color:var(--ink-2);margin:0 0 4px}
+  .count .mono{color:var(--teal-deep);font-size:15px}
+
+  /* app index rows */
+  .app{border-bottom:1px solid var(--line)}
+  .app-head{
+    width:100%;display:grid;align-items:center;gap:8px 20px;text-align:left;
+    grid-template-columns:64px 1fr auto auto;
+    background:none;border:none;color:var(--ink);
+    padding:22px 8px;min-height:44px;
+  }
+  .app-head:hover{background:var(--row-hover)}
+  .app .idx{font-family:"IBM Plex Mono",monospace;font-size:15px;color:var(--teal)}
+  .app h4{margin:0;font-size:clamp(20px,3.4vw,30px);font-weight:900;line-height:1.35;overflow-wrap:anywhere}
+  .app .desc{margin:2px 0 0;color:var(--ink-2);font-size:15px}
+  .app .meta{font-size:13px;font-weight:700;color:var(--ink-2);text-align:right;line-height:1.7;white-space:nowrap}
+  .app .meta .mono{color:var(--teal-deep);font-size:15px}
+  .app .chev{font-size:17px;color:var(--teal);transition:transform .25s}
+  .app.open .chev{transform:rotate(45deg)}
+  .app-body{display:none;padding:4px 8px 28px 84px;max-width:52em}
+  .app.open .app-body{display:block}
+  .chips{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 14px;padding:0;list-style:none}
+  .chips li{font-size:13px;font-weight:700;background:var(--chip);padding:3px 12px;border-radius:999px}
+  .cta{
+    display:inline-flex;align-items:center;min-height:44px;
+    background:var(--ink);color:var(--paper);font-weight:700;font-size:13px;
+    letter-spacing:.08em;padding:10px 22px;border:none;text-decoration:none;
+  }
+  .cta:hover{background:var(--teal-deep);color:#fff}
+  @media (prefers-color-scheme: dark){ .cta:hover{color:#06201e} }
+  .list-note{font-size:13px;font-weight:700;color:var(--ink-2);margin:18px 8px 0;max-width:52em}
+  @media (max-width:640px){
+    .app-head{grid-template-columns:40px 1fr auto;padding:18px 4px}
+    .app .meta{display:none}
+    .app-body{padding-left:44px}
+  }
+  .app[hidden]{display:none}
+
+
+  /* field groups */
+  .group[hidden]{display:none}
+  .group-head{
+    display:flex;align-items:baseline;gap:8px 16px;flex-wrap:wrap;
+    margin-top:38px;padding:16px 8px 6px;border-top:3px solid var(--teal);
+  }
+  .group:first-child .group-head{margin-top:14px}
+  .group-head .g-no{font-family:"IBM Plex Mono",monospace;font-size:15px;color:var(--orange)}
+  .group-head h3{margin:0;font-size:clamp(22px,3.6vw,30px);font-weight:900;line-height:1.3}
+  .group-head p{margin:0 0 0 auto;font-size:13px;font-weight:700;color:var(--ink-2)}
+  @media (max-width:640px){ .group-head p{margin-left:0;width:100%} }
+
+  /* featured entry apps */
+  .app.featured{background:var(--row-hover);border-bottom:2px solid var(--teal)}
+  .app.featured .app-head{padding:28px 8px}
+  .app.featured .idx{color:var(--orange);font-size:17px}
+  .app.featured h4{font-size:clamp(26px,4.6vw,40px)}
+  .app.featured .desc{font-size:17px}
+  .badge{
+    display:inline-block;margin-bottom:8px;padding:2px 12px;
+    background:var(--orange);color:#fff;
+    font-size:13px;font-weight:900;letter-spacing:.14em;line-height:1.6;
+  }
+  @media (prefers-color-scheme: dark){ .badge{color:#2a1408} }
+  @media (max-width:640px){ .app.featured .app-head{padding:22px 4px} }
+
+  /* day timeline */
+  .day{display:grid;grid-template-columns:110px 1fr;border-bottom:1px solid var(--line);padding:24px 8px;gap:8px 24px}
+  .day .when{font-family:"IBM Plex Mono",monospace;font-size:17px;color:var(--teal-deep);padding-top:4px}
+  .day h3{margin:0 0 4px;font-size:20px;font-weight:900}
+  .day p{margin:0;color:var(--ink-2);max-width:44em}
+  .day p strong{color:var(--ink)}
+  @media (max-width:640px){ .day{grid-template-columns:1fr} .day .when{padding-top:0} }
+
+  /* maker */
+  .maker{
+    margin-top:clamp(44px,7vw,84px);
+    background:var(--teal-deep);color:#eaf5f3;
+    padding:clamp(36px,6vw,64px) clamp(16px,4vw,44px);
+  }
+  @media (prefers-color-scheme: dark){ .maker{background:#0e2f2c;color:#e8f2f0} }
+  .maker .no{font-family:"IBM Plex Mono",monospace;font-size:15px;color:#ffb287}
+  .maker h2{margin:8px 0 18px}
+  .maker p{max-width:42em;margin:0 0 14px;font-size:17px}
+  .maker p:last-child{margin-bottom:0;font-size:15px;opacity:.85}
+
+  /* design notes */
+  .notes{padding-bottom:clamp(44px,7vw,72px)}
+  details{border:1px solid var(--line);margin-top:22px}
+  summary{
+    cursor:pointer;font-weight:700;font-size:15px;
+    padding:16px 20px;min-height:44px;list-style:none;
+  }
+  summary::-webkit-details-marker{display:none}
+  summary::after{content:"＋";float:right;color:var(--teal)}
+  details[open] summary::after{content:"－"}
+  .notes-body{padding:0 20px 20px;color:var(--ink-2)}
+  .notes-body ul{margin:0;padding-left:1.3em}
+  .notes-body li{margin-bottom:6px}
+  .notes-body strong{color:var(--ink)}
+
+  footer{
+    border-top:2px solid var(--ink);
+    padding:20px clamp(16px,4vw,44px) 28px;
+    display:flex;flex-wrap:wrap;gap:6px 28px;
+    font-size:13px;font-weight:700;color:var(--ink-2);
+  }
+  footer .mono{color:var(--teal-deep)}
+
+  @media (prefers-reduced-motion: reduce){
+    html{scroll-behavior:auto}
+    .app .chev{transition:none}
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <span class="mark" aria-hidden="true">
+    <!-- kingfisher: geometric mark, teal back / orange belly / long beak -->
+    <svg width="44" height="34" viewBox="0 0 44 34" role="img" aria-label="">
+      <polygon points="6,20 22,6 34,10 26,22 12,26" fill="var(--teal)"/>
+      <polygon points="12,26 26,22 30,28 18,31" fill="var(--orange)"/>
+      <polygon points="32,9 44,13 33,15" fill="var(--ink)"/>
+      <circle cx="29" cy="12" r="1.8" fill="var(--paper)"/>
+      <polygon points="6,20 0,30 12,26" fill="var(--teal-deep)"/>
+    </svg>
+  </span>
+  <div class="brand">まっきーのアプリ<small>スキマ5分で資格勉強</small></div>
+  <nav aria-label="ページ内">
+    <a href="#apps">アプリ一覧</a>
+    <a href="#day">1日の使い方</a>
+    <a href="#maker">作っている人</a>
+  </nav>
+</header>
+
+<div class="hero">
+  <p class="vertical" aria-hidden="true">東京へ片道一時間</p>
+  <div class="hero-meta">
+    <span>通勤のスキマで</span>
+    <span>スマホ1つで</span>
+    <span>1問から</span>
+  </div>
+  <h1>満員電車でも、<br><span class="num">5</span>分<span class="teal">進む。</span></h1>
+  <p class="hero-lead">
+    机に向かう時間が取れない社会人のための、資格・語学アプリを中心とした個人開発アプリ集です。
+    Google Playで製品版リリース中の全13本を、分野ごとに載せています。迷ったら「入口の1本」からどうぞ。
+    <strong>できない日があっても、そこで終わりにしない</strong>形を目指して作っています。
+  </p>
+
+  <div class="timetable" aria-label="1日の流れ">
+    <div><div class="t">07:xx</div><div class="d">往路・満員電車<br>片手で1問だけ</div></div>
+    <div><div class="t">12:xx</div><div class="d">昼休み<br>間違えた問題の復習</div></div>
+    <div><div class="t">19:xx</div><div class="d">帰路・座れたら<br>解説を読み込む</div></div>
+    <div><div class="t">25:xx</div><div class="d">深夜1時間<br>アプリを作る時間</div></div>
+  </div>
+</div>
+
+<section id="apps">
+  <div class="sec-head">
+    <span class="no">01</span>
+    <h2>アプリ一覧</h2>
+    <p>製品版 全13本・5分野<br>行をタップすると開きます</p>
+  </div>
+
+  <div class="filters" role="group" aria-label="分野で絞り込む">
+    <button type="button" data-filter="all" aria-pressed="true">すべて</button>
+    <button type="button" data-filter="money" aria-pressed="false">お金・事務</button>
+    <button type="button" data-filter="it" aria-pressed="false">IT・情報</button>
+    <button type="button" data-filter="programming" aria-pressed="false">プログラミング</button>
+    <button type="button" data-filter="language" aria-pressed="false">語学</button>
+    <button type="button" data-filter="life" aria-pressed="false">暮らし・その他</button>
+  </div>
+  <p class="count" id="count" aria-live="polite"><span class="mono">13</span> 本を表示中（2026-12-12にGoogle Play開発者ページで確認）</p>
+
+  <div id="app-list">
+    <div class="group" data-group="money">
+
+      <div class="group-head">
+
+        <span class="g-no">F-01</span>
+
+        <h3>お金・事務</h3>
+
+        <p>仕事と家計の基礎から｜2本</p>
+
+      </div>
+
+      <article class="app featured" data-cat="money">
+        <button type="button" class="app-head" aria-expanded="false">
+          <span class="idx">A-01</span>
+          <span>
+            <span class="badge">入口の1本</span>
+          <h4>FP3級 過去問528問｜ファイナンシャルプランナー</h4>
+            <p class="desc">ファイナンシャルプランナー3級の過去問528問に取り組むためのアプリです。</p>
+          </span>
+          <span class="meta"><span class="mono">528問</span><br>お金・事務</span>
+          <span class="chev" aria-hidden="true">＋</span>
+        </button>
+        <div class="app-body">
+          <ul class="chips"><li>お金・事務</li><li>Google Play 製品版</li></ul>
+          <a class="cta" href="https://play.google.com/store/apps/details?id=com.kawanova.fp3trainer" target="_blank" rel="noopener noreferrer">Google Playで見る ↗</a>
+        </div>
+      </article>
+
+      <article class="app featured" data-cat="money">
+        <button type="button" class="app-head" aria-expanded="false">
+          <span class="idx">A-02</span>
+          <span>
+            <span class="badge">入口の1本</span>
+          <h4>簿記3級 仕訳ドリル｜毎日5問・勘定科目練習</h4>
+            <p class="desc">簿記3級の仕訳を毎日5問、勘定科目の練習に使うドリルです。</p>
+          </span>
+          <span class="meta"><span class="mono">毎日5問</span><br>お金・事務</span>
+          <span class="chev" aria-hidden="true">＋</span>
+        </button>
+        <div class="app-body">
+          <ul class="chips"><li>お金・事務</li><li>Google Play 製品版</li></ul>
+          <a class="cta" href="https://play.google.com/store/apps/details?id=com.kawanova.bokijournal" target="_blank" rel="noopener noreferrer">Google Playで見る ↗</a>
+        </div>
+      </article>
+
+    </div>
+
+    <div class="group" data-group="it">
+
+      <div class="group-head">
+
+        <span class="g-no">F-02</span>
+
+        <h3>IT・情報</h3>
+
+        <p>情報系資格の入口から、その先へ｜4本</p>
+
+      </div>
+
+      <article class="app featured" data-cat="it">
+        <button type="button" class="app-head" aria-expanded="false">
+          <span class="idx">A-03</span>
+          <span>
+            <span class="badge">入口の1本</span>
+          <h4>ITパスポート過去問1500問｜全問解説・無料・令和8年</h4>
+            <p class="desc">ITパスポートの過去問1500問に全問解説を付けた、令和8年の無料アプリです。</p>
+          </span>
+          <span class="meta"><span class="mono">1500問</span><br>IT・情報</span>
+          <span class="chev" aria-hidden="true">＋</span>
+        </button>
+        <div class="app-body">
+          <ul class="chips"><li>IT・情報</li><li>Google Play 製品版</li></ul>
+          <a class="cta" href="https://play.google.com/store/apps/details?id=com.kawanova.itpassportdrill" target="_blank" rel="noopener noreferrer">Google Playで見る ↗</a>
+        </div>
+      </article>
+
+      <article class="app" data-cat="it">
+        <button type="button" class="app-head" aria-expanded="false">
+          <span class="idx">A-04</span>
+          <span>
+            <h4>基本情報技術者 科目A 過去問ドリル641問</h4>
+            <p class="desc">基本情報技術者の科目Aの過去問ドリル、641問です。</p>
+          </span>
+          <span class="meta"><span class="mono">641問</span><br>IT・情報</span>
+          <span class="chev" aria-hidden="true">＋</span>
+        </button>
+        <div class="app-body">
+          <ul class="chips"><li>IT・情報</li><li>Google Play 製品版</li></ul>
+          <a class="cta" href="https://play.google.com/store/apps/details?id=com.kawanova.fedrilla" target="_blank" rel="noopener noreferrer">Google Playで見る ↗</a>
+        </div>
+      </article>
+
+      <article class="app" data-cat="it">
+        <button type="button" class="app-head" aria-expanded="false">
+          <span class="idx">A-05</span>
+          <span>
+            <h4>基本情報技術者 科目B 過去問・アルゴリズム特訓</h4>
+            <p class="desc">基本情報技術者の科目Bについて、過去問とアルゴリズムを特訓するアプリです。</p>
+          </span>
+          <span class="meta"><span class="mono">科目B</span><br>IT・情報</span>
+          <span class="chev" aria-hidden="true">＋</span>
+        </button>
+        <div class="app-body">
+          <ul class="chips"><li>IT・情報</li><li>Google Play 製品版</li></ul>
+          <a class="cta" href="https://play.google.com/store/apps/details?id=com.kawanova.fedrill" target="_blank" rel="noopener noreferrer">Google Playで見る ↗</a>
+        </div>
+      </article>
+
+      <article class="app" data-cat="it">
+        <button type="button" class="app-head" aria-expanded="false">
+          <span class="idx">A-06</span>
+          <span>
+            <h4>クラウドプラクティショナー問題集 for AWS(非公式)</h4>
+            <p class="desc">AWSクラウドプラクティショナー対策の問題集です（非公式）。</p>
+          </span>
+          <span class="meta"><span class="mono">AWS</span><br>IT・情報</span>
+          <span class="chev" aria-hidden="true">＋</span>
+        </button>
+        <div class="app-body">
+          <ul class="chips"><li>IT・情報</li><li>非公式</li><li>Google Play 製品版</li></ul>
+          <a class="cta" href="https://play.google.com/store/apps/details?id=com.kawanova.awsclfdrill" target="_blank" rel="noopener noreferrer">Google Playで見る ↗</a>
+        </div>
+      </article>
+
+    </div>
+
+    <div class="group" data-group="programming">
+
+      <div class="group-head">
+
+        <span class="g-no">F-03</span>
+
+        <h3>プログラミング</h3>
+
+        <p>Python3試験シリーズ 3本｜3本</p>
+
+      </div>
+
+      <article class="app" data-cat="programming">
+        <button type="button" class="app-head" aria-expanded="false">
+          <span class="idx">A-07</span>
+          <span>
+            <h4>Python3 基礎試験 模擬問題集｜全358問</h4>
+            <p class="desc">Python3基礎試験の模擬問題集、全358問です。</p>
+          </span>
+          <span class="meta"><span class="mono">358問</span><br>プログラミング</span>
+          <span class="chev" aria-hidden="true">＋</span>
+        </button>
+        <div class="app-body">
+          <ul class="chips"><li>プログラミング</li><li>Google Play 製品版</li></ul>
+          <a class="cta" href="https://play.google.com/store/apps/details?id=com.kawadev.python3basic" target="_blank" rel="noopener noreferrer">Google Playで見る ↗</a>
+        </div>
+      </article>
+
+      <article class="app" data-cat="programming">
+        <button type="button" class="app-head" aria-expanded="false">
+          <span class="idx">A-08</span>
+          <span>
+            <h4>Python3 実践試験 模擬問題集｜全282問</h4>
+            <p class="desc">Python3実践試験の模擬問題集、全282問です。</p>
+          </span>
+          <span class="meta"><span class="mono">282問</span><br>プログラミング</span>
+          <span class="chev" aria-hidden="true">＋</span>
+        </button>
+        <div class="app-body">
+          <ul class="chips"><li>プログラミング</li><li>Google Play 製品版</li></ul>
+          <a class="cta" href="https://play.google.com/store/apps/details?id=com.kawadev.python3practical" target="_blank" rel="noopener noreferrer">Google Playで見る ↗</a>
+        </div>
+      </article>
+
+      <article class="app" data-cat="programming">
+        <button type="button" class="app-head" aria-expanded="false">
+          <span class="idx">A-09</span>
+          <span>
+            <h4>Python3データ分析試験 模擬問題集 全280問</h4>
+            <p class="desc">Python3データ分析試験の模擬問題集、全280問です。</p>
+          </span>
+          <span class="meta"><span class="mono">280問</span><br>プログラミング</span>
+          <span class="chev" aria-hidden="true">＋</span>
+        </button>
+        <div class="app-body">
+          <ul class="chips"><li>プログラミング</li><li>Google Play 製品版</li></ul>
+          <a class="cta" href="https://play.google.com/store/apps/details?id=com.kawadev.python3basicdata" target="_blank" rel="noopener noreferrer">Google Playで見る ↗</a>
+        </div>
+      </article>
+
+    </div>
+
+    <div class="group" data-group="language">
+
+      <div class="group-head">
+
+        <span class="g-no">F-04</span>
+
+        <h3>語学</h3>
+
+        <p>英語の4技能を1本で｜1本</p>
+
+      </div>
+
+      <article class="app" data-cat="language">
+        <button type="button" class="app-head" aria-expanded="false">
+          <span class="idx">A-10</span>
+          <span>
+            <h4>英検®準2級プラス 対策ドリル - 1000問・4技能</h4>
+            <p class="desc">英検®準2級プラスの対策ドリルで、1000問・4技能を扱います。</p>
+          </span>
+          <span class="meta"><span class="mono">1000問</span><br>語学</span>
+          <span class="chev" aria-hidden="true">＋</span>
+        </button>
+        <div class="app-body">
+          <ul class="chips"><li>語学</li><li>Google Play 製品版</li></ul>
+          <a class="cta" href="https://play.google.com/store/apps/details?id=com.kawanova.eikendrill" target="_blank" rel="noopener noreferrer">Google Playで見る ↗</a>
+        </div>
+      </article>
+
+    </div>
+
+    <div class="group" data-group="life">
+
+      <div class="group-head">
+
+        <span class="g-no">F-05</span>
+
+        <h3>暮らし・その他</h3>
+
+        <p>資格以外も作っています｜3本</p>
+
+      </div>
+
+      <article class="app" data-cat="life">
+        <button type="button" class="app-head" aria-expanded="false">
+          <span class="idx">A-11</span>
+          <span>
+            <h4>暇つぶしミニゲーム56選｜オフライン＆2人対戦</h4>
+            <p class="desc">オフラインで遊べるミニゲーム56選と、2人対戦を収めたアプリです。</p>
+          </span>
+          <span class="meta"><span class="mono">56選</span><br>暮らし・その他</span>
+          <span class="chev" aria-hidden="true">＋</span>
+        </button>
+        <div class="app-body">
+          <ul class="chips"><li>暮らし・その他</li><li>Google Play 製品版</li></ul>
+          <a class="cta" href="https://play.google.com/store/apps/details?id=com.kawanova.minigames56" target="_blank" rel="noopener noreferrer">Google Playで見る ↗</a>
+        </div>
+      </article>
+
+      <article class="app" data-cat="life">
+        <button type="button" class="app-head" aria-expanded="false">
+          <span class="idx">A-12</span>
+          <span>
+            <h4>ズボラFit AI：スマホを置くだけ筋トレ回数測定</h4>
+            <p class="desc">スマホを置くだけで筋トレの回数を測定するAIアプリです。</p>
+          </span>
+          <span class="meta"><span class="mono">AI</span><br>暮らし・その他</span>
+          <span class="chev" aria-hidden="true">＋</span>
+        </button>
+        <div class="app-body">
+          <ul class="chips"><li>暮らし・その他</li><li>Google Play 製品版</li></ul>
+          <a class="cta" href="https://play.google.com/store/apps/details?id=com.kawanova.lazyfitnessai" target="_blank" rel="noopener noreferrer">Google Playで見る ↗</a>
+        </div>
+      </article>
+
+      <article class="app" data-cat="life">
+        <button type="button" class="app-head" aria-expanded="false">
+          <span class="idx">A-13</span>
+          <span>
+            <h4>犬の散歩 気温・路面温度＆寒さチェック｜わんぽ</h4>
+            <p class="desc">犬の散歩前に、気温・路面温度と寒さをチェックするアプリです。</p>
+          </span>
+          <span class="meta"><span class="mono">わんぽ</span><br>暮らし・その他</span>
+          <span class="chev" aria-hidden="true">＋</span>
+        </button>
+        <div class="app-body">
+          <ul class="chips"><li>暮らし・その他</li><li>Google Play 製品版</li></ul>
+          <a class="cta" href="https://play.google.com/store/apps/details?id=com.kawanova.dogwalk" target="_blank" rel="noopener noreferrer">Google Playで見る ↗</a>
+        </div>
+      </article>
+
+    </div>
+  </div>
+
+  <p class="list-note">※ 資格・試験対策アプリはすべて非公式の個人開発アプリで、各試験の実施団体とは関係ありません。合格を保証するものではありません。</p>
+</section>
+
+<section id="day">
+  <div class="sec-head">
+    <span class="no">02</span>
+    <h2>1日の使い方</h2>
+    <p>場所ごとに<br>やることを変える</p>
+  </div>
+
+  <div class="day">
+    <div class="when">往路</div>
+    <div>
+      <h3>満員電車では、スマホ1つ・片手で</h3>
+      <p>本は開けないし、両手も使えない。だから<strong>1問だけ解いて閉じられる</strong>形を大事にしています。音声が使える教材は、聞くだけの日があってもいい。</p>
+    </div>
+  </div>
+  <div class="day">
+    <div class="when">帰路</div>
+    <div>
+      <h3>座れたら、解説とテキスト</h3>
+      <p>朝に間違えた問題の解説を読み直す時間。座れなかった日は、それで終わりでいい。<strong>毎日きっちりやる前提にしない</strong>のが続けるコツだと思っています。</p>
+    </div>
+  </div>
+  <div class="day">
+    <div class="when">深夜</div>
+    <div>
+      <h3>1時間だけ、作る側に回る</h3>
+      <p>勉強する側の不便を、作る側で直す。深夜1時間×AIで少しずつ改善して、<strong>うまくいかなかったことも含めて</strong>記録していきます。</p>
+    </div>
+  </div>
+</section>
+
+<div class="maker" id="maker">
+  <span class="no">03</span>
+  <h2>作っている人</h2>
+  <p>40代のハードウェアエンジニアです。東京へ片道1時間の通勤と、深夜1時間の個人開発で、資格勉強のアプリを作っています。</p>
+  <p>成功談ではなく、試行錯誤の記録として。資格そのものが大事だという前提で、「続け方の工夫」と本音を書いています。</p>
+</div>
+
+<section class="notes">
+  <div class="sec-head">
+    <span class="no">04</span>
+    <h2>このページについて</h2>
+  </div>
+  <details>
+    <summary>デザインの作法（demolab / gemini-frontend-design の適用メモ）</summary>
+    <div class="notes-body">
+      <p>「サイトがAIっぽくなる問題」への対策として、google-gemini/demolab の gemini-frontend-design スキルの作法を当てて作ったページです。</p>
+      <ul>
+        <li><strong>視覚的方向性は1つ</strong>：「駅の案内板 × 問題集の索引」。罫線と番号で組み立て、カードの影やグラデーションは使わない。</li>
+        <li><strong>色は題材から引く</strong>：アイコンのカワセミの青緑を主色に、腹の橙を小さな差し色に。ベージュ＋テラコッタ、ダーク＋ネオンパープルには逃げない。</li>
+        <li><strong>フォントは2種類まで</strong>：Zen Kaku Gothic New と、時刻・番号用の IBM Plex Mono。本文サイズは13 / 15 / 17pxの3段階。</li>
+        <li><strong>半分こヒーロー禁止</strong>：見出しは画面幅いっぱいに使い、右画像との分割はしない。縦書きの「東京へ片道一時間」で余白に意味を持たせる。</li>
+        <li><strong>装飾ではなく文字と比率</strong>：大きな見出し、等幅の時刻表示、索引番号（A-01…）がそのままデザイン要素になっている。</li>
+        <li><strong>分野で分けて、入口を作る</strong>：資格・語学10本は お金・事務 / IT・情報 / プログラミング / 語学 の4分野に分け、入口になる3本（ITパスポート・FP3級・簿記3級）だけ見出しを大きくして「入口の1本」と表示。同じ重さで並べない。</li>
+        <li>掲載アプリは、2026-12-12にGoogle Play開発者ページで確認した製品版13本です。</li>
+      </ul>
+    </div>
+  </details>
+</section>
+
+<footer>
+  <span class="mono">KAWANOVA</span>
+  <span>まっきー｜スキマ5分で資格勉強</span>
+  <span>深夜1時間×AI個人開発</span>
+</footer>
+
+<script>
+  // filter
+  var filterBtns = document.querySelectorAll('.filters button');
+  var apps = document.querySelectorAll('.app');
+  var count = document.getElementById('count');
+  filterBtns.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      filterBtns.forEach(function(b){ b.setAttribute('aria-pressed','false'); });
+      btn.setAttribute('aria-pressed','true');
+      var f = btn.getAttribute('data-filter');
+      var shown = 0;
+      apps.forEach(function(app){
+        var show = (f === 'all' || app.getAttribute('data-cat') === f);
+        app.hidden = !show;
+        if (show) shown++;
+      });
+      document.querySelectorAll('.group').forEach(function(group){
+        var any = false;
+        group.querySelectorAll('.app').forEach(function(app){ if (!app.hidden) any = true; });
+        group.hidden = !any;
+      });
+      count.innerHTML = '<span class="mono">' + shown + '</span> 本を表示中（2026-12-12にGoogle Play開発者ページで確認）';
+    });
+  });
+
+  // expand rows
+  document.querySelectorAll('.app-head').forEach(function(head){
+    head.addEventListener('click', function(){
+      var app = head.parentElement;
+      var open = app.classList.toggle('open');
+      head.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+</script>
+</body>
+</html>
