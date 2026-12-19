@@ -272,7 +272,7 @@
   <h1>満員電車でも、<br><span class="num">5</span>分<span class="teal">進む。</span></h1>
   <p class="hero-lead">
     机に向かう時間が取れない社会人のための、資格・語学アプリを中心とした個人開発アプリ集です。
-    Google Playで製品版リリース中の全13本を、分野ごとに載せています。迷ったら「入口の1本」からどうぞ。
+    Google Playで製品版リリース中の全14本を、分野ごとに載せています。迷ったら「入口の1本」からどうぞ。
     <strong>できない日があっても、そこで終わりにしない</strong>形を目指して作っています。
   </p>
 
@@ -288,7 +288,7 @@
   <div class="sec-head">
     <span class="no">01</span>
     <h2>アプリ一覧</h2>
-    <p>製品版 全13本・5分野<br>行をタップすると開きます</p>
+    <p>製品版 全14本・5分野<br>行をタップすると開きます</p>
   </div>
 
   <div class="filters" role="group" aria-label="分野で絞り込む">
@@ -299,7 +299,7 @@
     <button type="button" data-filter="language" aria-pressed="false">語学</button>
     <button type="button" data-filter="life" aria-pressed="false">暮らし・その他</button>
   </div>
-  <p class="count" id="count" aria-live="polite"><span class="mono">13</span> 本を表示中（2026-12-12にGoogle Play開発者ページで確認）</p>
+  <p class="count" id="count" aria-live="polite"><span class="mono">14</span> 本を表示中（2026-12-18にGoogle Play開発者ページで確認）</p>
 
   <div id="app-list">
     <div class="group" data-group="money">
@@ -358,7 +358,7 @@
 
         <h3>IT・情報</h3>
 
-        <p>情報系資格の入口から、その先へ｜4本</p>
+        <p>情報系資格の入口から、その先へ｜5本</p>
 
       </div>
 
@@ -424,6 +424,22 @@
         <div class="app-body">
           <ul class="chips"><li>IT・情報</li><li>非公式</li><li>Google Play 製品版</li></ul>
           <a class="cta" href="https://play.google.com/store/apps/details?id=com.kawanova.awsclfdrill" target="_blank" rel="noopener noreferrer">Google Playで見る ↗</a>
+        </div>
+      </article>
+
+      <article class="app" data-cat="it">
+        <button type="button" class="app-head" aria-expanded="false">
+          <span class="idx">A-14</span>
+          <span>
+            <h4>生成AIパスポート 突破ドリル - 400問一問一答</h4>
+            <p class="desc">生成AIパスポート対策の400問を、一問一答で回せるドリルです（非公式）。</p>
+          </span>
+          <span class="meta"><span class="mono">400問</span><br>IT・情報</span>
+          <span class="chev" aria-hidden="true">＋</span>
+        </button>
+        <div class="app-body">
+          <ul class="chips"><li>IT・情報</li><li>非公式</li><li>Google Play 製品版</li></ul>
+          <a class="cta" href="https://play.google.com/store/apps/details?id=com.kawanova.genaipassportdrill" target="_blank" rel="noopener noreferrer">Google Playで見る ↗</a>
         </div>
       </article>
 
@@ -639,8 +655,8 @@
         <li><strong>フォントは2種類まで</strong>：Zen Kaku Gothic New と、時刻・番号用の IBM Plex Mono。本文サイズは13 / 15 / 17pxの3段階。</li>
         <li><strong>半分こヒーロー禁止</strong>：見出しは画面幅いっぱいに使い、右画像との分割はしない。縦書きの「東京へ片道一時間」で余白に意味を持たせる。</li>
         <li><strong>装飾ではなく文字と比率</strong>：大きな見出し、等幅の時刻表示、索引番号（A-01…）がそのままデザイン要素になっている。</li>
-        <li><strong>分野で分けて、入口を作る</strong>：資格・語学10本は お金・事務 / IT・情報 / プログラミング / 語学 の4分野に分け、入口になる3本（ITパスポート・FP3級・簿記3級）だけ見出しを大きくして「入口の1本」と表示。同じ重さで並べない。</li>
-        <li>掲載アプリは、2026-12-12にGoogle Play開発者ページで確認した製品版13本です。</li>
+        <li><strong>分野で分けて、入口を作る</strong>：資格・語学11本は お金・事務 / IT・情報 / プログラミング / 語学 の4分野に分け、入口になる3本（ITパスポート・FP3級・簿記3級）だけ見出しを大きくして「入口の1本」と表示。同じ重さで並べない。</li>
+        <li>掲載アプリは、2026-12-18にGoogle Play開発者ページで確認した製品版14本です。</li>
       </ul>
     </div>
   </details>
@@ -673,7 +689,7 @@
         group.querySelectorAll('.app').forEach(function(app){ if (!app.hidden) any = true; });
         group.hidden = !any;
       });
-      count.innerHTML = '<span class="mono">' + shown + '</span> 本を表示中（2026-12-12にGoogle Play開発者ページで確認）';
+      count.innerHTML = '<span class="mono">' + shown + '</span> 本を表示中（2026-12-18にGoogle Play開発者ページで確認）';
     });
   });
 
