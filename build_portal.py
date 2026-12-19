@@ -10,7 +10,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent
 
-# 2026-12-12 に Google Play 開発者ページで確認した製品版13本
+# 2026-12-18 に Google Play 開発者ページで確認した製品版14本
 APPS = [
     ("資格・語学", "FP3級 過去問528問", "com.kawanova.fp3trainer"),
     ("資格・語学", "簿記3級 仕訳ドリル", "com.kawanova.bokijournal"),
@@ -21,6 +21,7 @@ APPS = [
     ("資格・語学", "Python3 基礎試験 模擬問題集", "com.kawadev.python3basic"),
     ("資格・語学", "Python3 実践試験 模擬問題集", "com.kawadev.python3practical"),
     ("資格・語学", "Python3データ分析試験 模擬問題集", "com.kawadev.python3basicdata"),
+    ("資格・語学", "生成AIパスポート 突破ドリル - 400問一問一答", "com.kawanova.genaipassportdrill"),
     ("資格・語学", "英検準2級プラス 対策ドリル", "com.kawanova.eikendrill"),
     ("暮らし・その他", "暇つぶしミニゲーム56選", "com.kawanova.minigames56"),
     ("暮らし・その他", "ズボラFit AI", "com.kawanova.lazyfitnessai"),
