@@ -1,51 +1,55 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="ja">
 <head>
-<meta charset="utf-8" />
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
-<meta name="color-scheme" content="light dark" />
-<link rel="icon" href="data:," />
-<title>アプリ一覧｜まっきー スキマ5分で資格勉強</title>
-<meta name="description" content="まっきーが個人開発しているAndroidアプリの一覧。Google Playで製品版リリース中の資格・語学アプリと、暮らし・その他のアプリを掲載しています。" />
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Zen+Kaku+Gothic+New:wght@500;700;900&display=swap" rel="stylesheet">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>アプリ一覧｜まっきー</title>
+<meta name="description" content="まっきーが個人開発しているAndroidアプリの一覧。Google Playで製品版リリース中の資格・語学アプリと、暮らし・その他のアプリを掲載しています。">
+<link rel="canonical" href="https://kawanova.github.io/apps/">
+
 <style>
+*{box-sizing:border-box}
+body{margin:0;font-family:"Hiragino Kaku Gothic ProN","Yu Gothic",Meiryo,sans-serif;color:#14201f;background:#fbfcfb;line-height:1.6}
+.portal-wrap{max-width:880px;margin:0 auto;padding:14px 18px 0}
+.brandline{font-size:13px;color:#475569}
+.brandline b{color:#14201f;font-weight:700}
+.brandline a{color:inherit;text-decoration:none}
+.portal-tabs{display:flex;flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;margin-top:6px;border-bottom:1px solid #cbd5d1}
+.portal-tabs a{color:#475569;font-size:15px;padding:10px 14px;margin-bottom:-1px;white-space:nowrap;text-decoration:none;border-bottom:3px solid transparent}
+.portal-tabs a[aria-current="page"]{color:#14201f;font-weight:700;border-bottom-color:#0e6b6e;text-decoration:underline;text-underline-offset:4px}
+.portal-tabs .n{font-family:ui-monospace,Menlo,monospace;font-size:13px;color:#475569;margin-left:5px}
+.portal-footer{max-width:880px;margin:0 auto;padding:12px 18px 40px;border-top:1px solid #cbd5d1;font-size:13px;color:#475569}
+.portal-footer .maker{max-width:42em}
+.portal-footer .maker h2{font-size:17px;color:#14201f;margin:8px 0 6px}
+.portal-footer .maker p{margin:0 0 6px}
+.sns{margin-top:12px;font-size:13px;color:#475569}
+.sns a{color:#14201f;text-decoration-color:#cbd5d1;text-underline-offset:3px}
+.sns .sep{color:#cbd5d1;margin:0 6px}
+@media(max-width:480px){.portal-wrap{padding:12px 14px 0}.portal-tabs a{font-size:13px;padding:10px 6px}.portal-footer{padding-left:14px;padding-right:14px}}
+
+
   :root{
-    --paper:#f4f7f6;
-    --ink:#0e2422;
-    --ink-2:#435c59;
-    --line:#c9d8d5;
-    --teal:#00798a;
-    --teal-deep:#00525f;
-    --teal-bright:#00a3b5;
-    --orange:#e06426;
-    --row-hover:#e9f1ef;
-    --chip:#e2eeec;
+    --paper:#fbfcfb;
+    --ink:#14201f;
+    --ink-2:#475569;
+    --line:#cbd5d1;
+    --teal:#0e6b6e;
+    --teal-deep:#14201f;
+    --teal-bright:#475569;
+    --orange:#475569;
+    --row-hover:transparent;
+    --chip:transparent;
   }
-  @media (prefers-color-scheme: dark){
-    :root{
-      --paper:#0b1b1a;
-      --ink:#e8f2f0;
-      --ink-2:#9db8b4;
-      --line:#26403d;
-      --teal:#2bb3c4;
-      --teal-deep:#7fd3de;
-      --teal-bright:#2bb3c4;
-      --orange:#f07f45;
-      --row-hover:#122826;
-      --chip:#16302d;
-    }
-  }
+  
   *{box-sizing:border-box}
   html{scroll-behavior:smooth}
   body{
     margin:0;background:var(--paper);color:var(--ink);
-    font-family:"Zen Kaku Gothic New",sans-serif;
+    font-family:"Hiragino Kaku Gothic ProN","Yu Gothic",Meiryo,sans-serif;
     font-size:15px;line-height:1.75;font-weight:500;
     padding-bottom:max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px));
   }
-  .mono{font-family:"IBM Plex Mono",monospace}
+  .mono{font-family:ui-monospace,Menlo,monospace}
   a{color:inherit}
   button{font:inherit;cursor:pointer}
 
@@ -79,7 +83,7 @@
     font-size:clamp(42px,9.2vw,118px);
   }
   h1 .teal{color:var(--teal)}
-  h1 .num{font-family:"IBM Plex Mono",monospace;font-weight:500;letter-spacing:-.04em}
+  h1 .num{font-family:ui-monospace,Menlo,monospace;font-weight:500;letter-spacing:-.04em}
   .hero-lead{
     max-width:36em;margin:clamp(20px,3.5vw,36px) 0 0;font-size:17px;
   }
@@ -99,7 +103,7 @@
   }
   .timetable > div{padding:14px 16px 16px;border-left:1px solid var(--line)}
   .timetable > div:first-child{border-left:none;padding-left:0}
-  .timetable .t{font-family:"IBM Plex Mono",monospace;font-size:17px;color:var(--teal-deep)}
+  .timetable .t{font-family:ui-monospace,Menlo,monospace;font-size:17px;color:var(--teal-deep)}
   .timetable .d{font-size:13px;font-weight:700;color:var(--ink-2);line-height:1.6}
   @media (max-width:640px){
     .timetable{grid-template-columns:1fr 1fr}
@@ -111,7 +115,7 @@
   /* ---------- sections ---------- */
   section{padding:clamp(44px,7vw,84px) clamp(16px,4vw,44px) 0}
   .sec-head{display:flex;align-items:baseline;gap:18px;border-bottom:2px solid var(--ink);padding-bottom:12px}
-  .sec-head .no{font-family:"IBM Plex Mono",monospace;font-size:15px;color:var(--orange)}
+  .sec-head .no{font-family:ui-monospace,Menlo,monospace;font-size:15px;color:var(--orange)}
   h2{margin:0;font-size:clamp(26px,4.5vw,40px);font-weight:900;line-height:1.3}
   .sec-head p{margin:0 0 0 auto;font-size:13px;font-weight:700;color:var(--ink-2);text-align:right}
   @media (max-width:640px){ .sec-head p{display:none} }
@@ -123,9 +127,8 @@
     border:1.5px solid var(--ink);background:transparent;color:var(--ink);
     font-weight:700;font-size:13px;letter-spacing:.06em;
   }
-  .filters button[aria-pressed="true"]{background:var(--teal);border-color:var(--teal);color:#fff}
-  @media (prefers-color-scheme: dark){
-    .filters button[aria-pressed="true"]{color:#06201e}
+  .filters button[aria-pressed="true"]{background:var(--teal);border-color:var(--teal);color:#fbfcfb}
+  
   }
   .count{font-size:13px;font-weight:700;color:var(--ink-2);margin:0 0 4px}
   .count .mono{color:var(--teal-deep);font-size:15px}
@@ -139,7 +142,7 @@
     padding:22px 8px;min-height:44px;
   }
   .app-head:hover{background:var(--row-hover)}
-  .app .idx{font-family:"IBM Plex Mono",monospace;font-size:15px;color:var(--teal)}
+  .app .idx{font-family:ui-monospace,Menlo,monospace;font-size:15px;color:var(--teal)}
   .app h4{margin:0;font-size:clamp(20px,3.4vw,30px);font-weight:900;line-height:1.35;overflow-wrap:anywhere}
   .app .desc{margin:2px 0 0;color:var(--ink-2);font-size:15px}
   .app .meta{font-size:13px;font-weight:700;color:var(--ink-2);text-align:right;line-height:1.7;white-space:nowrap}
@@ -155,8 +158,8 @@
     background:var(--ink);color:var(--paper);font-weight:700;font-size:13px;
     letter-spacing:.08em;padding:10px 22px;border:none;text-decoration:none;
   }
-  .cta:hover{background:var(--teal-deep);color:#fff}
-  @media (prefers-color-scheme: dark){ .cta:hover{color:#06201e} }
+  .cta:hover{background:var(--teal-deep);color:#fbfcfb}
+   }
   .list-note{font-size:13px;font-weight:700;color:var(--ink-2);margin:18px 8px 0;max-width:52em}
   @media (max-width:640px){
     .app-head{grid-template-columns:40px 1fr auto;padding:18px 4px}
@@ -173,7 +176,7 @@
     margin-top:38px;padding:16px 8px 6px;border-top:3px solid var(--teal);
   }
   .group:first-child .group-head{margin-top:14px}
-  .group-head .g-no{font-family:"IBM Plex Mono",monospace;font-size:15px;color:var(--orange)}
+  .group-head .g-no{font-family:ui-monospace,Menlo,monospace;font-size:15px;color:var(--orange)}
   .group-head h3{margin:0;font-size:clamp(22px,3.6vw,30px);font-weight:900;line-height:1.3}
   .group-head p{margin:0 0 0 auto;font-size:13px;font-weight:700;color:var(--ink-2)}
   @media (max-width:640px){ .group-head p{margin-left:0;width:100%} }
@@ -186,15 +189,15 @@
   .app.featured .desc{font-size:17px}
   .badge{
     display:inline-block;margin-bottom:8px;padding:2px 12px;
-    background:var(--orange);color:#fff;
+    background:var(--orange);color:#fbfcfb;
     font-size:13px;font-weight:900;letter-spacing:.14em;line-height:1.6;
   }
-  @media (prefers-color-scheme: dark){ .badge{color:#2a1408} }
+   }
   @media (max-width:640px){ .app.featured .app-head{padding:22px 4px} }
 
   /* day timeline */
   .day{display:grid;grid-template-columns:110px 1fr;border-bottom:1px solid var(--line);padding:24px 8px;gap:8px 24px}
-  .day .when{font-family:"IBM Plex Mono",monospace;font-size:17px;color:var(--teal-deep);padding-top:4px}
+  .day .when{font-family:ui-monospace,Menlo,monospace;font-size:17px;color:var(--teal-deep);padding-top:4px}
   .day h3{margin:0 0 4px;font-size:20px;font-weight:900}
   .day p{margin:0;color:var(--ink-2);max-width:44em}
   .day p strong{color:var(--ink)}
@@ -203,11 +206,11 @@
   /* maker */
   .maker{
     margin-top:clamp(44px,7vw,84px);
-    background:var(--teal-deep);color:#eaf5f3;
+    background:var(--teal-deep);color:#14201f;
     padding:clamp(36px,6vw,64px) clamp(16px,4vw,44px);
   }
-  @media (prefers-color-scheme: dark){ .maker{background:#0e2f2c;color:#e8f2f0} }
-  .maker .no{font-family:"IBM Plex Mono",monospace;font-size:15px;color:#ffb287}
+   }
+  .maker .no{font-family:ui-monospace,Menlo,monospace;font-size:15px;color:#475569}
   .maker h2{margin:8px 0 18px}
   .maker p{max-width:42em;margin:0 0 14px;font-size:17px}
   .maker p:last-child{margin-bottom:0;font-size:15px;opacity:.85}
@@ -239,54 +242,113 @@
     html{scroll-behavior:auto}
     .app .chev{transition:none}
   }
+
+  /* === 色を絞った版 === */
+  :root{--paper:#fbfcfb;--ink:#14201f;--ink-2:#475569;--line:#cbd5d1;--teal:#0e6b6e;--teal-deep:#14201f;--teal-bright:#475569;--orange:#475569;--row-hover:transparent;--chip:transparent}
+  a{color:#14201f;text-decoration:underline;text-decoration-color:#cbd5d1;text-underline-offset:3px}
+  header nav a,.cta{text-decoration:none}
+  header nav a:hover{color:#14201f;text-decoration:underline;text-decoration-color:#cbd5d1}
+  .hero-meta{color:#475569}
+  h1 .teal{color:#14201f}
+  .hero-lead strong{color:#14201f}
+  .timetable .t{color:#14201f}
+  .sec-head .no{color:#475569}
+  .filters button[aria-pressed="true"]{background:#14201f;border-color:#14201f;color:#fbfcfb}
+  .count .mono{color:#14201f}
+  .app .idx{color:#475569}
+  .app .meta .mono{color:#475569}
+  .app .chev{color:#475569}
+  .app-head:hover{background:transparent}
+  .chips li{border:1px solid #cbd5d1;background:transparent}
+  .cta{background:#14201f;color:#fbfcfb}
+  .cta:hover{background:#14201f;color:#fbfcfb;text-decoration:underline;text-decoration-color:#cbd5d1}
+  .group-head{border-top:3px solid #0e6b6e}
+  .group-head .g-no{color:#0e6b6e}
+  .app.featured{background:transparent;border-bottom:2px solid #0e6b6e}
+  .app.featured .idx{color:#475569}
+  .badge{background:#14201f;color:#fbfcfb}
+  .day .when{color:#475569}
+  .maker{background:transparent;color:#14201f;border-top:3px solid #0e6b6e}
+  .maker .no{color:#475569}
+  summary::after{color:#475569}
+  footer .mono{color:#475569}
+  #apps{padding-top:18px}
+
+
+/* === 文字バランス統一（全タブ共通） === */
+body{font-size:13px;line-height:1.6;font-weight:400}
+h2,h3,h4{font-weight:700;line-height:1.6}
+.wrap{max-width:880px;margin:0 auto;padding:10px 18px 48px}
+.summary{font-family:ui-monospace,Menlo,monospace;font-size:13px;color:#475569;margin:0;font-weight:400}
+.cat{margin-top:18px}
+.cat-head{display:flex;flex-wrap:wrap;align-items:baseline;gap:10px;border-left:6px solid #0e6b6e;padding-left:10px}
+.code{font-family:ui-monospace,Menlo,monospace;font-size:13px;color:#0e6b6e;font-weight:700}
+.cat-head h2{font-size:20px;margin:0}
+.cat-lead{font-size:13px;color:#475569;font-weight:400}
+.site{border-bottom:1px solid #cbd5d1;padding:14px 0 10px}
+.site-main{display:flex;gap:12px;align-items:flex-start}
+.num{font-family:ui-monospace,Menlo,monospace;font-size:13px;color:#475569;font-weight:400;padding-top:4px;white-space:nowrap}
+.site-text h3{font-size:17px;margin:0}
+.site-text p{font-size:13px;color:#475569;margin:2px 0 0;font-weight:400}
+.domain,.count{font-family:ui-monospace,Menlo,monospace;font-size:13px;color:#475569;font-weight:400}
+.reps{margin:8px 0 0 52px}
+.reps a{font-size:13px}
+.maps{margin-top:12px}
+.maps-label,.maps a{font-size:13px}
+footer{margin-top:36px;font-size:13px;color:#475569;font-weight:400}
+@media(max-width:480px){.wrap{padding:16px 14px 40px}.site-meta{display:none}.reps{margin-left:0}}
+
+/* アプリ側の独自要素を同じ基準に合わせる */
+section{max-width:880px;margin:0 auto;padding:18px 18px 0}
+#apps{padding-top:18px}
+.sec-head,.group-head{display:flex;flex-wrap:wrap;align-items:baseline;gap:10px;border-left:6px solid #0e6b6e;border-top:none;border-bottom:none;padding:0 0 0 10px}
+.sec-head .no,.group-head .g-no{font-family:ui-monospace,Menlo,monospace;font-size:13px;color:#0e6b6e;font-weight:700}
+.sec-head h2,.group-head h3{font-size:20px;margin:0}
+.sec-head p,.group-head p{display:block;width:auto;margin:0;font-size:13px;color:#475569;font-weight:400;text-align:left}
+.group-head,.group:first-child .group-head{margin-top:18px}
+.filters{margin:14px 0 0;gap:6px}
+.filters button{font-size:13px;font-weight:400;letter-spacing:normal;padding:6px 14px;min-height:36px}
+.count{font-size:13px;color:#475569;font-weight:400;margin:8px 0 0}
+.count .mono{font-size:13px;color:#475569}
+.app-head,.app.featured .app-head{grid-template-columns:40px 1fr auto auto;align-items:start;gap:8px 12px;padding:14px 0 10px}
+.app .idx,.app.featured .idx{font-family:ui-monospace,Menlo,monospace;font-size:13px;color:#475569;font-weight:400;padding-top:4px}
+.app h4,.app.featured h4{font-size:17px}
+.app .desc,.app.featured .desc{font-size:13px;color:#475569;font-weight:400;margin:2px 0 0}
+.app .meta{display:block;font-size:13px;color:#475569;font-weight:400;line-height:1.6}
+.app .meta .mono{font-size:13px;color:#475569}
+.app .chev{font-size:13px;color:#475569;padding-top:4px}
+.badge{font-size:13px;font-weight:700;letter-spacing:normal;line-height:1.6;padding:2px 8px;margin-bottom:6px}
+.app-body{padding:4px 0 14px 52px;max-width:none}
+.chips{gap:6px;margin:0 0 10px}
+.chips li{font-size:13px;font-weight:400;padding:3px 10px}
+.cta{font-size:13px;font-weight:700;letter-spacing:normal;min-height:36px;padding:8px 16px}
+.list-note{font-size:13px;color:#475569;font-weight:400;margin:14px 0 0}
+.day{grid-template-columns:52px 1fr;gap:8px 12px;padding:14px 0 10px}
+.day .when{font-family:ui-monospace,Menlo,monospace;font-size:13px;color:#475569;font-weight:400;padding-top:4px}
+.day h3{font-size:17px;margin:0}
+.day p{font-size:13px;color:#475569;font-weight:400;margin:2px 0 0}
+details{margin-top:14px}
+summary{font-size:17px;font-weight:700;line-height:1.6;padding:14px 16px 10px}
+.notes-body{font-size:13px;color:#475569;font-weight:400;padding:0 16px 14px}
+.notes{padding-bottom:48px}
+@media(max-width:480px){
+  section{padding-left:14px;padding-right:14px}
+  .app-head,.app.featured .app-head{grid-template-columns:40px 1fr auto;padding:14px 0 10px}
+  .app .meta{display:none}
+  .app-body{padding-left:0}
+  .day{grid-template-columns:52px 1fr}
+  .notes{padding-bottom:40px}
+}
+
 </style>
 </head>
 <body>
-
-<header>
-  <span class="mark" aria-hidden="true">
-    <!-- kingfisher: geometric mark, teal back / orange belly / long beak -->
-    <svg width="44" height="34" viewBox="0 0 44 34" role="img" aria-label="">
-      <polygon points="6,20 22,6 34,10 26,22 12,26" fill="var(--teal)"/>
-      <polygon points="12,26 26,22 30,28 18,31" fill="var(--orange)"/>
-      <polygon points="32,9 44,13 33,15" fill="var(--ink)"/>
-      <circle cx="29" cy="12" r="1.8" fill="var(--paper)"/>
-      <polygon points="6,20 0,30 12,26" fill="var(--teal-deep)"/>
-    </svg>
-  </span>
-  <div class="brand">まっきーのアプリ<small>スキマ5分で資格勉強</small></div>
-  <nav aria-label="ページ内">
-    <a href="#apps">アプリ一覧</a>
-    <a href="#day">1日の使い方</a>
-    <a href="#maker">作っている人</a>
-  </nav>
-</header>
-
-<div class="hero">
-  <p class="vertical" aria-hidden="true">東京へ片道一時間</p>
-  <div class="hero-meta">
-    <span>通勤のスキマで</span>
-    <span>スマホ1つで</span>
-    <span>1問から</span>
-  </div>
-  <h1>満員電車でも、<br><span class="num">5</span>分<span class="teal">進む。</span></h1>
-  <p class="hero-lead">
-    机に向かう時間が取れない社会人のための、資格・語学アプリを中心とした個人開発アプリ集です。
-    Google Playで製品版リリース中の全14本を、分野ごとに載せています。迷ったら「入口の1本」からどうぞ。
-    <strong>できない日があっても、そこで終わりにしない</strong>形を目指して作っています。
-  </p>
-
-  <div class="timetable" aria-label="1日の流れ">
-    <div><div class="t">07:xx</div><div class="d">往路・満員電車<br>片手で1問だけ</div></div>
-    <div><div class="t">12:xx</div><div class="d">昼休み<br>間違えた問題の復習</div></div>
-    <div><div class="t">19:xx</div><div class="d">帰路・座れたら<br>解説を読み込む</div></div>
-    <div><div class="t">25:xx</div><div class="d">深夜1時間<br>アプリを作る時間</div></div>
-  </div>
-</div>
+<div class="portal-wrap"><header><div class="brandline"><a href="/"><b>まっきー</b>｜深夜1時間の個人開発</a></div><nav class="portal-tabs" aria-label="一覧の切り替え"><a href="/apps/" aria-current="page">アプリ<span class="n">14</span></a><a href="/sites/">サイト<span class="n">18</span></a><a href="/extensions/">Chrome拡張<span class="n">3</span></a><a href="/books/">Kindleの本<span class="n">3</span></a><a href="/data/">デジタルデータ<span class="n">12</span></a></nav></header></div>
+<main>
 
 <section id="apps">
   <div class="sec-head">
-    <span class="no">01</span>
+    
     <h2>アプリ一覧</h2>
     <p>製品版 全14本・5分野<br>行をタップすると開きます</p>
   </div>
@@ -306,7 +368,7 @@
 
       <div class="group-head">
 
-        <span class="g-no">F-01</span>
+        
 
         <h3>お金・事務</h3>
 
@@ -316,7 +378,7 @@
 
       <article class="app featured" data-cat="money">
         <button type="button" class="app-head" aria-expanded="false">
-          <span class="idx">A-01</span>
+          <span class="idx">01</span>
           <span>
             <span class="badge">入口の1本</span>
           <h4>FP3級 過去問528問｜ファイナンシャルプランナー</h4>
@@ -333,7 +395,7 @@
 
       <article class="app featured" data-cat="money">
         <button type="button" class="app-head" aria-expanded="false">
-          <span class="idx">A-02</span>
+          <span class="idx">02</span>
           <span>
             <span class="badge">入口の1本</span>
           <h4>簿記3級 仕訳ドリル｜毎日5問・勘定科目練習</h4>
@@ -354,7 +416,7 @@
 
       <div class="group-head">
 
-        <span class="g-no">F-02</span>
+        
 
         <h3>IT・情報</h3>
 
@@ -364,7 +426,7 @@
 
       <article class="app featured" data-cat="it">
         <button type="button" class="app-head" aria-expanded="false">
-          <span class="idx">A-03</span>
+          <span class="idx">03</span>
           <span>
             <span class="badge">入口の1本</span>
           <h4>ITパスポート過去問1500問｜全問解説・無料・令和8年</h4>
@@ -381,7 +443,7 @@
 
       <article class="app" data-cat="it">
         <button type="button" class="app-head" aria-expanded="false">
-          <span class="idx">A-04</span>
+          <span class="idx">04</span>
           <span>
             <h4>基本情報技術者 科目A 過去問ドリル641問</h4>
             <p class="desc">基本情報技術者の科目Aの過去問ドリル、641問です。</p>
@@ -397,7 +459,7 @@
 
       <article class="app" data-cat="it">
         <button type="button" class="app-head" aria-expanded="false">
-          <span class="idx">A-05</span>
+          <span class="idx">05</span>
           <span>
             <h4>基本情報技術者 科目B 過去問・アルゴリズム特訓</h4>
             <p class="desc">基本情報技術者の科目Bについて、過去問とアルゴリズムを特訓するアプリです。</p>
@@ -413,7 +475,7 @@
 
       <article class="app" data-cat="it">
         <button type="button" class="app-head" aria-expanded="false">
-          <span class="idx">A-06</span>
+          <span class="idx">06</span>
           <span>
             <h4>クラウドプラクティショナー問題集 for AWS(非公式)</h4>
             <p class="desc">AWSクラウドプラクティショナー対策の問題集です（非公式）。</p>
@@ -429,7 +491,7 @@
 
       <article class="app" data-cat="it">
         <button type="button" class="app-head" aria-expanded="false">
-          <span class="idx">A-14</span>
+          <span class="idx">07</span>
           <span>
             <h4>生成AIパスポート 突破ドリル - 400問一問一答</h4>
             <p class="desc">生成AIパスポート対策の400問を、一問一答で回せるドリルです（非公式）。</p>
@@ -449,7 +511,7 @@
 
       <div class="group-head">
 
-        <span class="g-no">F-03</span>
+        
 
         <h3>プログラミング</h3>
 
@@ -459,7 +521,7 @@
 
       <article class="app" data-cat="programming">
         <button type="button" class="app-head" aria-expanded="false">
-          <span class="idx">A-07</span>
+          <span class="idx">08</span>
           <span>
             <h4>Python3 基礎試験 模擬問題集｜全358問</h4>
             <p class="desc">Python3基礎試験の模擬問題集、全358問です。</p>
@@ -475,7 +537,7 @@
 
       <article class="app" data-cat="programming">
         <button type="button" class="app-head" aria-expanded="false">
-          <span class="idx">A-08</span>
+          <span class="idx">09</span>
           <span>
             <h4>Python3 実践試験 模擬問題集｜全282問</h4>
             <p class="desc">Python3実践試験の模擬問題集、全282問です。</p>
@@ -491,7 +553,7 @@
 
       <article class="app" data-cat="programming">
         <button type="button" class="app-head" aria-expanded="false">
-          <span class="idx">A-09</span>
+          <span class="idx">10</span>
           <span>
             <h4>Python3データ分析試験 模擬問題集 全280問</h4>
             <p class="desc">Python3データ分析試験の模擬問題集、全280問です。</p>
@@ -511,7 +573,7 @@
 
       <div class="group-head">
 
-        <span class="g-no">F-04</span>
+        
 
         <h3>語学</h3>
 
@@ -521,7 +583,7 @@
 
       <article class="app" data-cat="language">
         <button type="button" class="app-head" aria-expanded="false">
-          <span class="idx">A-10</span>
+          <span class="idx">11</span>
           <span>
             <h4>英検®準2級プラス 対策ドリル - 1000問・4技能</h4>
             <p class="desc">英検®準2級プラスの対策ドリルで、1000問・4技能を扱います。</p>
@@ -541,7 +603,7 @@
 
       <div class="group-head">
 
-        <span class="g-no">F-05</span>
+        
 
         <h3>暮らし・その他</h3>
 
@@ -551,7 +613,7 @@
 
       <article class="app" data-cat="life">
         <button type="button" class="app-head" aria-expanded="false">
-          <span class="idx">A-11</span>
+          <span class="idx">12</span>
           <span>
             <h4>暇つぶしミニゲーム56選｜オフライン＆2人対戦</h4>
             <p class="desc">オフラインで遊べるミニゲーム56選と、2人対戦を収めたアプリです。</p>
@@ -567,7 +629,7 @@
 
       <article class="app" data-cat="life">
         <button type="button" class="app-head" aria-expanded="false">
-          <span class="idx">A-12</span>
+          <span class="idx">13</span>
           <span>
             <h4>ズボラFit AI：スマホを置くだけ筋トレ回数測定</h4>
             <p class="desc">スマホを置くだけで筋トレの回数を測定するAIアプリです。</p>
@@ -583,7 +645,7 @@
 
       <article class="app" data-cat="life">
         <button type="button" class="app-head" aria-expanded="false">
-          <span class="idx">A-13</span>
+          <span class="idx">14</span>
           <span>
             <h4>犬の散歩 気温・路面温度＆寒さチェック｜わんぽ</h4>
             <p class="desc">犬の散歩前に、気温・路面温度と寒さをチェックするアプリです。</p>
@@ -605,7 +667,7 @@
 
 <section id="day">
   <div class="sec-head">
-    <span class="no">02</span>
+    
     <h2>1日の使い方</h2>
     <p>場所ごとに<br>やることを変える</p>
   </div>
@@ -633,40 +695,7 @@
   </div>
 </section>
 
-<div class="maker" id="maker">
-  <span class="no">03</span>
-  <h2>作っている人</h2>
-  <p>40代のハードウェアエンジニアです。東京へ片道1時間の通勤と、深夜1時間の個人開発で、資格勉強のアプリを作っています。</p>
-  <p>成功談ではなく、試行錯誤の記録として。資格そのものが大事だという前提で、「続け方の工夫」と本音を書いています。</p>
-</div>
 
-<section class="notes">
-  <div class="sec-head">
-    <span class="no">04</span>
-    <h2>このページについて</h2>
-  </div>
-  <details>
-    <summary>デザインの作法（demolab / gemini-frontend-design の適用メモ）</summary>
-    <div class="notes-body">
-      <p>「サイトがAIっぽくなる問題」への対策として、google-gemini/demolab の gemini-frontend-design スキルの作法を当てて作ったページです。</p>
-      <ul>
-        <li><strong>視覚的方向性は1つ</strong>：「駅の案内板 × 問題集の索引」。罫線と番号で組み立て、カードの影やグラデーションは使わない。</li>
-        <li><strong>色は題材から引く</strong>：アイコンのカワセミの青緑を主色に、腹の橙を小さな差し色に。ベージュ＋テラコッタ、ダーク＋ネオンパープルには逃げない。</li>
-        <li><strong>フォントは2種類まで</strong>：Zen Kaku Gothic New と、時刻・番号用の IBM Plex Mono。本文サイズは13 / 15 / 17pxの3段階。</li>
-        <li><strong>半分こヒーロー禁止</strong>：見出しは画面幅いっぱいに使い、右画像との分割はしない。縦書きの「東京へ片道一時間」で余白に意味を持たせる。</li>
-        <li><strong>装飾ではなく文字と比率</strong>：大きな見出し、等幅の時刻表示、索引番号（A-01…）がそのままデザイン要素になっている。</li>
-        <li><strong>分野で分けて、入口を作る</strong>：資格・語学11本は お金・事務 / IT・情報 / プログラミング / 語学 の4分野に分け、入口になる3本（ITパスポート・FP3級・簿記3級）だけ見出しを大きくして「入口の1本」と表示。同じ重さで並べない。</li>
-        <li>掲載アプリは、2026-12-18にGoogle Play開発者ページで確認した製品版14本です。</li>
-      </ul>
-    </div>
-  </details>
-</section>
-
-<footer>
-  <span class="mono">KAWANOVA</span>
-  <span>まっきー｜スキマ5分で資格勉強</span>
-  <span>深夜1時間×AI個人開発</span>
-</footer>
 
 <script>
   // filter
@@ -702,5 +731,13 @@
     });
   });
 </script>
+
+</main>
+<footer class="portal-footer">
+<div class="maker"><h2>作っている人</h2>
+<p>40代のハードウェアエンジニアです。東京へ片道1時間の通勤と、深夜1時間の個人開発で、資格勉強のアプリを作っています。</p>
+<p>成功談ではなく、試行錯誤の記録として。資格そのものが大事だという前提で、「続け方の工夫」と本音を書いています。</p>
+<div class="sns">発信先：<a href="https://x.com/KawaNova_dev">X</a><span class="sep">｜</span><a href="https://www.threads.com/@kawanova_study">Threads</a><span class="sep">｜</span><a href="https://www.instagram.com/kawanova_study/">Instagram</a><span class="sep">｜</span><a href="https://note.com/makio0511">Note</a><span class="sep">｜</span><a href="https://zenn.dev/kawanova">Zenn</a><span class="sep">｜</span><a href="https://qiita.com/KawaNova">Qiita</a><span class="sep">｜</span><a href="https://mackeylab.substack.com/">Substack</a><span class="sep">｜</span><a href="https://www.reddit.com/user/KawaNova/">Reddit</a><span class="sep">｜</span><a href="https://jp.pinterest.com/WabiSabiFrameArt/">Pinterest</a></div></div>
+</footer>
 </body>
 </html>
