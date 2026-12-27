@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>デジタルデータ｜まっきー</title>
+<meta name="description" content="まっきーがBOOTH・Gumroad・Payhipで販売しているデジタルデータと写真素材です。">
+<link rel="canonical" href="https://kawanova.github.io/data/">
+
+<style>
+*{box-sizing:border-box}
+body{margin:0;font-family:"Hiragino Kaku Gothic ProN","Yu Gothic",Meiryo,sans-serif;color:#14201f;background:#fbfcfb;line-height:1.6}
+.portal-wrap{max-width:880px;margin:0 auto;padding:14px 18px 0}
+.brandline{font-size:13px;color:#475569}
+.brandline b{color:#14201f;font-weight:700}
+.brandline a{color:inherit;text-decoration:none}
+.portal-tabs{display:flex;flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;margin-top:6px;border-bottom:1px solid #cbd5d1}
+.portal-tabs a{color:#475569;font-size:15px;padding:10px 14px;margin-bottom:-1px;white-space:nowrap;text-decoration:none;border-bottom:3px solid transparent}
+.portal-tabs a[aria-current="page"]{color:#14201f;font-weight:700;border-bottom-color:#0e6b6e;text-decoration:underline;text-underline-offset:4px}
+.portal-tabs .n{font-family:ui-monospace,Menlo,monospace;font-size:13px;color:#475569;margin-left:5px}
+.portal-footer{max-width:880px;margin:0 auto;padding:12px 18px 40px;border-top:1px solid #cbd5d1;font-size:13px;color:#475569}
+.portal-footer .maker{max-width:42em}
+.portal-footer .maker h2{font-size:17px;color:#14201f;margin:8px 0 6px}
+.portal-footer .maker p{margin:0 0 6px}
+.sns{margin-top:12px;font-size:13px;color:#475569}
+.sns a{color:#14201f;text-decoration-color:#cbd5d1;text-underline-offset:3px}
+.sns .sep{color:#cbd5d1;margin:0 6px}
+@media(max-width:480px){.portal-wrap{padding:12px 14px 0}.portal-tabs a{font-size:13px;padding:10px 6px}.portal-footer{padding-left:14px;padding-right:14px}}
+
+
+*{box-sizing:border-box}body{margin:0;font-family:"Hiragino Kaku Gothic ProN","Yu Gothic",Meiryo,sans-serif;color:#14201f;background:#fbfcfb;line-height:1.6}
+.wrap{max-width:880px;margin:0 auto;padding:10px 18px 48px}
+.summary{font-family:ui-monospace,Menlo,monospace;font-size:13px;color:#475569}
+.cat{margin-top:18px}
+.cat-head{display:flex;flex-wrap:wrap;align-items:baseline;gap:10px;border-left:6px solid #0e6b6e;padding-left:10px}
+.code{font-family:ui-monospace,Menlo,monospace;color:#0e6b6e;font-weight:700}
+.cat-head h2{font-size:20px;margin:0}
+.cat-lead{font-size:13px;color:#475569}
+.site{border-bottom:1px solid #cbd5d1;padding:14px 0 10px}
+.site-main{display:flex;gap:12px;align-items:flex-start}
+.num{font-family:ui-monospace,Menlo,monospace;font-size:13px;color:#475569;padding-top:4px;white-space:nowrap}
+.site-text{flex:1;min-width:0}
+.site-text h3{font-size:17px;margin:0}
+.site-text h3 a{color:#14201f;text-decoration:none}
+.site-text h3 a:hover{color:#0e6b6e;text-decoration:underline}
+.site-text p{font-size:13px;color:#475569;margin:2px 0 0}
+.site-meta{text-align:right;white-space:nowrap}
+.domain{display:block;font-family:ui-monospace,Menlo,monospace;font-size:13px;color:#475569}
+.count{display:block;font-family:ui-monospace,Menlo,monospace;font-size:13px;color:#475569}
+.reps{list-style:none;margin:8px 0 0 52px;padding:0;display:flex;flex-wrap:wrap;gap:6px 18px}
+.reps a{font-size:13px;color:#14201f;text-decoration-color:#cbd5d1;text-underline-offset:3px}
+footer{margin-top:36px;border-top:1px solid #cbd5d1;padding-top:12px;font-size:13px;color:#475569}
+@media(max-width:480px){.site-meta{display:none}.wrap{padding:16px 14px 40px}}
+
+
+/* === 文字バランス統一（全タブ共通） === */
+body{font-size:13px;line-height:1.6;font-weight:400}
+h2,h3,h4{font-weight:700;line-height:1.6}
+.wrap{max-width:880px;margin:0 auto;padding:10px 18px 48px}
+.summary{font-family:ui-monospace,Menlo,monospace;font-size:13px;color:#475569;margin:0;font-weight:400}
+.cat{margin-top:18px}
+.cat-head{display:flex;flex-wrap:wrap;align-items:baseline;gap:10px;border-left:6px solid #0e6b6e;padding-left:10px}
+.code{font-family:ui-monospace,Menlo,monospace;font-size:13px;color:#0e6b6e;font-weight:700}
+.cat-head h2{font-size:20px;margin:0}
+.cat-lead{font-size:13px;color:#475569;font-weight:400}
+.site{border-bottom:1px solid #cbd5d1;padding:14px 0 10px}
+.site-main{display:flex;gap:12px;align-items:flex-start}
+.num{font-family:ui-monospace,Menlo,monospace;font-size:13px;color:#475569;font-weight:400;padding-top:4px;white-space:nowrap}
+.site-text h3{font-size:17px;margin:0}
+.site-text p{font-size:13px;color:#475569;margin:2px 0 0;font-weight:400}
+.domain,.count{font-family:ui-monospace,Menlo,monospace;font-size:13px;color:#475569;font-weight:400}
+.reps{margin:8px 0 0 52px}
+.reps a{font-size:13px}
+.maps{margin-top:12px}
+.maps-label,.maps a{font-size:13px}
+footer{margin-top:36px;font-size:13px;color:#475569;font-weight:400}
+@media(max-width:480px){.wrap{padding:16px 14px 40px}.site-meta{display:none}.reps{margin-left:0}}
+
+</style>
+</head>
+<body>
+<div class="portal-wrap"><header><div class="brandline"><a href="/"><b>まっきー</b>｜深夜1時間の個人開発</a></div><nav class="portal-tabs" aria-label="一覧の切り替え"><a href="/apps/">アプリ<span class="n">14</span></a><a href="/sites/">サイト<span class="n">18</span></a><a href="/extensions/">Chrome拡張<span class="n">3</span></a><a href="/books/">Kindleの本<span class="n">3</span></a><a href="/data/" aria-current="page">デジタルデータ<span class="n">12</span></a></nav></header></div>
+<main>
+<div class="wrap">
+<div class="summary">全<b>12</b>商品（実務・旅行4＋フォト8、2026-12-28確認）</div>
+<section class="cat"><div class="cat-head"><h2>実務パックと旅行ガイド</h2><span class="cat-lead">印刷用PDF・台帳・定型文のセット｜4商品</span></div>
+<article class="site"><div class="site-main"><span class="num">01</span><div class="site-text"><h3><a href="https://kawanova.booth.pm/">宿泊税・入湯税 4言語印刷用POP＆OTA案内・月次台帳パック（2026–2027）</a></h3><p>日英中韓4言語のフロントPOP（A4印刷用PDF）、OTA事前案内テンプレ、月次納税台帳CSVの一式です。制度計算ハブの商用パック。</p></div><div class="site-meta"><span class="domain">BOOTH</span><span class="count">¥1,980</span></div></div></article>
+<article class="site"><div class="site-main"><span class="num">02–04</span><div class="site-text"><h3><a href="https://japan-tools-hub.pages.dev/">Japan Tools Hub デジタル商品（3商品）</a></h3><p>訪日旅行の費用計算ツールに合わせた、英語のデジタル商品です。桜前線2027向けを含む3商品。</p></div><div class="site-meta"><span class="domain">Gumroad</span><span class="count">$12〜$19</span></div></div></article>
+</section>
+<section class="cat"><div class="cat-head"><h2>フォト販売</h2><span class="cat-lead">壁に飾る写真プリントのセット｜8商品</span></div>
+<article class="site"><div class="site-main"><span class="num">05–12</span><div class="site-text"><h3><a href="https://payhip.com/WabiSabiFrameArt">WabiSabiFrameArt（Payhip）</a></h3><p>和の景色や静かな部屋に合う写真セットです。全部入りバンドルと無料サンプルもあります。</p></div><div class="site-meta"><span class="domain">Payhip</span><span class="count">無料〜$24.99</span></div></div><ul class="reps"><li><a href="https://payhip.com/b/Y9txe">全部入りバンドル 198枚 $24.99</a></li><li><a href="https://payhip.com/b/E4hGJ">無料サンプル 3枚</a></li><li><a href="https://payhip.com/b/LCbfE">Japandi Zen 30枚 $11.99</a></li><li><a href="https://payhip.com/b/9G70z">Japanese Four Seasons 48枚 $14.99</a></li><li><a href="https://payhip.com/b/bPSuY">Winter Snow 30枚 $9.99</a></li><li><a href="https://payhip.com/b/n5sJH">Sakura Spring 30枚 $9.99</a></li><li><a href="https://payhip.com/b/KGzxN">Kyoto 30枚 $11.99</a></li><li><a href="https://payhip.com/b/9lTOW">Calm Bedroom 30枚 $9.99</a></li></ul></article>
+</section>
+<p class="panel-note" style="font-size:13px;color:#475569;margin-top:36px;border-top:1px solid #cbd5d1;padding-top:12px">掲載内容は2026-12-28時点の販売状況に基づきます。</p>
+</div>
+</main>
+<footer class="portal-footer">
+<div class="maker"><h2>作っている人</h2>
+<p>40代のハードウェアエンジニアです。東京へ片道1時間の通勤と、深夜1時間の個人開発で、資格勉強のアプリを作っています。</p>
+<p>成功談ではなく、試行錯誤の記録として。資格そのものが大事だという前提で、「続け方の工夫」と本音を書いています。</p>
+<div class="sns">発信先：<a href="https://x.com/KawaNova_dev">X</a><span class="sep">｜</span><a href="https://www.threads.com/@kawanova_study">Threads</a><span class="sep">｜</span><a href="https://www.instagram.com/kawanova_study/">Instagram</a><span class="sep">｜</span><a href="https://note.com/makio0511">Note</a><span class="sep">｜</span><a href="https://zenn.dev/kawanova">Zenn</a><span class="sep">｜</span><a href="https://qiita.com/KawaNova">Qiita</a><span class="sep">｜</span><a href="https://mackeylab.substack.com/">Substack</a><span class="sep">｜</span><a href="https://www.reddit.com/user/KawaNova/">Reddit</a><span class="sep">｜</span><a href="https://jp.pinterest.com/WabiSabiFrameArt/">Pinterest</a></div></div>
+</footer>
+</body>
+</html>
