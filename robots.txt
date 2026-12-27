@@ -2,3 +2,4 @@ User-agent: *
 Allow: /
 
 Sitemap: https://kawanova.github.io/sitemap.xml
+Sitemap: https://kawanova.github.io/extensions/sitemap.xml
