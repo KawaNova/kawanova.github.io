@@ -6,13 +6,24 @@
 <link rel="apple-touch-icon" href="/favicon.svg" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>画像をAlt+クリックで保存し、まとめてダウンロード | QuickImage Saver</title>
-  <meta name="description" content="ページ上の画像をAlt+クリックで保存し、幅と形式で絞って一括保存する拡張の説明です。Chromeウェブストアは審査中です。" />
-  <meta name="robots" content="noindex" />
+  <meta name="description" content="ページ上の画像をAlt+クリックで保存し、幅と形式で絞って一括保存する拡張の説明です。" />
   <link rel="canonical" href="https://kawanova.github.io/extensions/image-downloader.html" />
   <link rel="alternate" hreflang="ja" href="https://kawanova.github.io/extensions/image-downloader.html" />
   <link rel="alternate" hreflang="en" href="https://kawanova.github.io/extensions/en/image-downloader.html" />
   <link rel="alternate" hreflang="x-default" href="https://kawanova.github.io/extensions/en/image-downloader.html" />
   <link rel="stylesheet" href="site.css" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "QuickImage Saver",
+    "applicationCategory": "BrowserApplication",
+    "operatingSystem": "Chrome",
+    "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+    "url": "https://chromewebstore.google.com/detail/akjkiginahiicbneajfdhckhiekipeef",
+    "description": "Save a page image with Alt+Click, or filter images by width and format and download the selection."
+  }
+  </script>
 </head>
 <body>
   <div class="wrap">
@@ -25,7 +36,11 @@
     </header>
 
     <h1>画像を Alt+クリックで保存する</h1>
-    <p class="lead">QuickImage Saver は、保存ダイアログを出さずに画像を Downloads へ落とす拡張です。Chrome ウェブストアは審査中なので、公開ページが開くまで追加ボタンは置きません。</p>
+    <p class="lead">QuickImage Saver は、保存ダイアログを出さずに画像を Downloads へ落とす拡張です。</p>
+    <div class="actions">
+      <a class="btn" href="https://chromewebstore.google.com/detail/akjkiginahiicbneajfdhckhiekipeef">Chrome に追加</a>
+    </div>
+    <p class="note">無料で使える範囲は、Alt+クリック保存と、幅・形式での一括保存です。Pro キーの販売は、いま止めています。</p>
     <p class="note">CSS の背景画像や、遅れて読み込まれる画像は、保存できないことがあります。</p>
 
     <img class="shot" src="assets/quickimage.png" alt="QuickImage Saver の Alt+クリック保存の画面" width="1280" height="800" />
@@ -45,6 +60,9 @@
         <tr><td>WebP から PNG への端末内変換、ドメイン別フォルダ、ファイル名の型</td><td>—</td><td>買い切り $5</td></tr>
       </tbody>
     </table>
+
+    <h2>よくある探し方</h2>
+    <p>ページ上の画像を Alt+クリックですぐ保存したいとき、サイズや形式（JPG / PNG / WebP / SVG など）で絞ってまとめてダウンロードしたいときに使います。</p>
 
     <h2>権限</h2>
     <p>Alt+クリックのために、http と https のページでコンテンツスクリプトが動きます。画像の保存時は、画像の配信元からブラウザが取得します。開発者のサーバーへページ内容は送りません。</p>

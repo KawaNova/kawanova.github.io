@@ -6,13 +6,24 @@
 <link rel="apple-touch-icon" href="/favicon.svg" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>Alt+Click image downloader and bulk save | QuickImage Saver</title>
-  <meta name="description" content="Save a page image with Alt+Click, or filter images by width and format and download the selection. The Chrome Web Store listing is still in review." />
-  <meta name="robots" content="noindex" />
+  <meta name="description" content="Save a page image with Alt+Click, or filter images by width and format and download the selection." />
   <link rel="canonical" href="https://kawanova.github.io/extensions/en/image-downloader.html" />
   <link rel="alternate" hreflang="en" href="https://kawanova.github.io/extensions/en/image-downloader.html" />
   <link rel="alternate" hreflang="ja" href="https://kawanova.github.io/extensions/image-downloader.html" />
   <link rel="alternate" hreflang="x-default" href="https://kawanova.github.io/extensions/en/image-downloader.html" />
   <link rel="stylesheet" href="../site.css" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "QuickImage Saver",
+    "applicationCategory": "BrowserApplication",
+    "operatingSystem": "Chrome",
+    "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+    "url": "https://chromewebstore.google.com/detail/akjkiginahiicbneajfdhckhiekipeef",
+    "description": "Save a page image with Alt+Click, or filter images by width and format and download the selection."
+  }
+  </script>
 </head>
 <body>
   <div class="wrap">
@@ -25,7 +36,11 @@
     </header>
 
     <h1>Save an image with Alt+Click</h1>
-    <p class="lead">QuickImage Saver saves an image to Downloads without a Save As dialog. The Chrome Web Store page is still in review, so this page does not link to it yet.</p>
+    <p class="lead">QuickImage Saver saves an image to Downloads without a Save As dialog.</p>
+    <div class="actions">
+      <a class="btn" href="https://chromewebstore.google.com/detail/akjkiginahiicbneajfdhckhiekipeef">Add to Chrome</a>
+    </div>
+    <p class="note">The free part covers Alt+Click save and bulk download filtered by width and format. Pro key sales are paused for now.</p>
     <p class="note">CSS background images and images that load later may not be saved.</p>
 
     <img class="shot" src="../assets/quickimage.png" alt="QuickImage Saver Alt+Click save screen" width="1280" height="800" />
@@ -45,6 +60,9 @@
         <tr><td>Local WebP to PNG, domain folders, rename patterns</td><td>—</td><td>$5 once</td></tr>
       </tbody>
     </table>
+
+    <h2>When to use it</h2>
+    <p>Use it when you want to save page images with Alt+Click without a Save As dialog, or scan a page and bulk-download images filtered by width and format.</p>
 
     <h2>Permissions</h2>
     <p>Alt+Click uses a content script on http and https pages. When an image is saved, the browser fetches it from the site that hosts the image. Page contents are not sent to the developer.</p>

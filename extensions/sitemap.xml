@@ -3,14 +3,14 @@
         xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://kawanova.github.io/extensions/</loc>
-    <lastmod>2026-12-27</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <xhtml:link rel="alternate" hreflang="ja" href="https://kawanova.github.io/extensions/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://kawanova.github.io/extensions/en/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://kawanova.github.io/extensions/en/" />
   </url>
   <url>
     <loc>https://kawanova.github.io/extensions/en/</loc>
-    <lastmod>2026-12-27</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://kawanova.github.io/extensions/en/" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://kawanova.github.io/extensions/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://kawanova.github.io/extensions/en/" />
@@ -42,5 +42,19 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://kawanova.github.io/extensions/en/blur-before-screenshot.html" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://kawanova.github.io/extensions/blur-before-screenshot.html" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://kawanova.github.io/extensions/en/blur-before-screenshot.html" />
+  </url>
+  <url>
+    <loc>https://kawanova.github.io/extensions/image-downloader.html</loc>
+    <lastmod>2027-01-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://kawanova.github.io/extensions/image-downloader.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://kawanova.github.io/extensions/en/image-downloader.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kawanova.github.io/extensions/en/image-downloader.html" />
+  </url>
+  <url>
+    <loc>https://kawanova.github.io/extensions/en/image-downloader.html</loc>
+    <lastmod>2027-01-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kawanova.github.io/extensions/en/image-downloader.html" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://kawanova.github.io/extensions/image-downloader.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kawanova.github.io/extensions/en/image-downloader.html" />
   </url>
 </urlset>
